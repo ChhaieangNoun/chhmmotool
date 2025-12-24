@@ -1,0 +1,3 @@
+RewriteEngine On
+# បញ្ជូនពីទំព័រដើម ទៅកាន់ទំព័រ Login
+RewriteRule ^$ /public/admin/login [L,R=301]
